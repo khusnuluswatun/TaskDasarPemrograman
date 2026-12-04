@@ -1,12 +1,11 @@
 #include <iostream>
-// trial branch
 using namespace std;
 
 int main(){
-    float UAS;
+    float tugas;
     
-    cout << "Masukkan nilai UAS berikut.. " << endl;
-    cout << "UAS: ";
-    cin >> UAS;
+    cout << "Masukkan nilai berikut.. " << endl;
+    cout << "Tugas: ";
+    cin >> tugas;
 
 }

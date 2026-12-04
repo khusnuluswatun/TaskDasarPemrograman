@@ -2,7 +2,6 @@
 #include <iostream>
 #include <iomanip>
 using namespace std;
-// ini kuis ddp semester 1 2025
 
 main(){
 								 
